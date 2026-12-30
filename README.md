@@ -2,10 +2,7 @@
 
 Waterloo CS (Calisthenics Studies)
 
-Interested in Computer Vision, Robotics, Electric vehicles, Alternative Energy Systems and Physics in general.
-
-
-ig: bariumlanthanum
+Interested in Computer Vision, Graphics, Simulations, Robotics, Electric vehicles and Physics
 
 discord: bariumlanthanum
 
